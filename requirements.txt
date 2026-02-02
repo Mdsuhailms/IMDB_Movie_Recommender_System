@@ -1,0 +1,8 @@
+selenium
+webdriver_manager
+time
+pandas
+re
+nltk
+scikit-learn
+streamlit
